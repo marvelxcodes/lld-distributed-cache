@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.cache.eviction.LRUPolicyTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-04-08T09:37:17.640Z" hostname="arch" time="0.004">
+  <properties/>
+  <testcase name="testEvictCandidateEmptyCache()" classname="com.cache.eviction.LRUPolicyTest" time="0.0"/>
+  <testcase name="testOnAccessUpdatesTimestamp()" classname="com.cache.eviction.LRUPolicyTest" time="0.002"/>
+  <testcase name="testOnPutInitializesEntry()" classname="com.cache.eviction.LRUPolicyTest" time="0.0"/>
+  <testcase name="testEvictCandidateReturnsLRU()" classname="com.cache.eviction.LRUPolicyTest" time="0.0"/>
+  <testcase name="testNullCacheThrows()" classname="com.cache.eviction.LRUPolicyTest" time="0.001"/>
+  <testcase name="testEvictCandidateAfterAccess()" classname="com.cache.eviction.LRUPolicyTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

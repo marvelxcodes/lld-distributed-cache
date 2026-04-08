@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.cache.DistributedCacheTest" tests="17" skipped="0" failures="0" errors="0" timestamp="2026-04-08T09:37:17.591Z" hostname="arch" time="0.045">
+  <properties/>
+  <testcase name="testNullKeyOrValueThrows()" classname="com.cache.DistributedCacheTest" time="0.015"/>
+  <testcase name="testConstructorValidation()" classname="com.cache.DistributedCacheTest" time="0.0"/>
+  <testcase name="testAddNode()" classname="com.cache.DistributedCacheTest" time="0.001"/>
+  <testcase name="testGetDatabase()" classname="com.cache.DistributedCacheTest" time="0.0"/>
+  <testcase name="testGetDistributionStrategy()" classname="com.cache.DistributedCacheTest" time="0.0"/>
+  <testcase name="testGetMissingFromBothReturnsEmpty()" classname="com.cache.DistributedCacheTest" time="0.001"/>
+  <testcase name="testGetNode()" classname="com.cache.DistributedCacheTest" time="0.001"/>
+  <testcase name="testDistributionAcrossNodes()" classname="com.cache.DistributedCacheTest" time="0.002"/>
+  <testcase name="testCacheEvictionOnNodeFull()" classname="com.cache.DistributedCacheTest" time="0.001"/>
+  <testcase name="testRemoveNode()" classname="com.cache.DistributedCacheTest" time="0.0"/>
+  <testcase name="testGetCacheHit()" classname="com.cache.DistributedCacheTest" time="0.001"/>
+  <testcase name="testPutStoresInCacheAndDatabase()" classname="com.cache.DistributedCacheTest" time="0.0"/>
+  <testcase name="testWithDifferentEvictionPolicies()" classname="com.cache.DistributedCacheTest" time="0.0"/>
+  <testcase name="testConvenienceConstructor()" classname="com.cache.DistributedCacheTest" time="0.0"/>
+  <testcase name="testClearAll()" classname="com.cache.DistributedCacheTest" time="0.001"/>
+  <testcase name="testWithConsistentHashing()" classname="com.cache.DistributedCacheTest" time="0.005"/>
+  <testcase name="testGetCacheMissFallsBackToDatabase()" classname="com.cache.DistributedCacheTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

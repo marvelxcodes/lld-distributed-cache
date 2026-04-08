@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.cache.node.CacheNodeTest" tests="13" skipped="0" failures="0" errors="0" timestamp="2026-04-08T09:37:17.644Z" hostname="arch" time="0.007">
+  <properties/>
+  <testcase name="testLRUEvictionOrder()" classname="com.cache.node.CacheNodeTest" time="0.001"/>
+  <testcase name="testConstructorValidation()" classname="com.cache.node.CacheNodeTest" time="0.0"/>
+  <testcase name="testUpdateExistingKey()" classname="com.cache.node.CacheNodeTest" time="0.0"/>
+  <testcase name="testClear()" classname="com.cache.node.CacheNodeTest" time="0.0"/>
+  <testcase name="testEvictionWhenFull()" classname="com.cache.node.CacheNodeTest" time="0.001"/>
+  <testcase name="testSize()" classname="com.cache.node.CacheNodeTest" time="0.0"/>
+  <testcase name="testToString()" classname="com.cache.node.CacheNodeTest" time="0.001"/>
+  <testcase name="testContainsKey()" classname="com.cache.node.CacheNodeTest" time="0.0"/>
+  <testcase name="testPutAndGet()" classname="com.cache.node.CacheNodeTest" time="0.0"/>
+  <testcase name="testNullKeyOrValue()" classname="com.cache.node.CacheNodeTest" time="0.0"/>
+  <testcase name="testGetStorageReturnsUnmodifiableView()" classname="com.cache.node.CacheNodeTest" time="0.0"/>
+  <testcase name="testGetMissingKey()" classname="com.cache.node.CacheNodeTest" time="0.0"/>
+  <testcase name="testRemove()" classname="com.cache.node.CacheNodeTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

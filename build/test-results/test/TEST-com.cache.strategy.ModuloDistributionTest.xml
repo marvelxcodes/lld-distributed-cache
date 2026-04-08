@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.cache.strategy.ModuloDistributionTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-04-08T09:37:17.665Z" hostname="arch" time="0.006">
+  <properties/>
+  <testcase name="testDifferentKeysMayRouteToDifferentNodes()" classname="com.cache.strategy.ModuloDistributionTest" time="0.001"/>
+  <testcase name="testAllNodesAreReachable()" classname="com.cache.strategy.ModuloDistributionTest" time="0.001"/>
+  <testcase name="testSingleNode()" classname="com.cache.strategy.ModuloDistributionTest" time="0.001"/>
+  <testcase name="testEmptyNodesThrows()" classname="com.cache.strategy.ModuloDistributionTest" time="0.001"/>
+  <testcase name="testNullNodesThrows()" classname="com.cache.strategy.ModuloDistributionTest" time="0.0"/>
+  <testcase name="testNullKeyThrows()" classname="com.cache.strategy.ModuloDistributionTest" time="0.0"/>
+  <testcase name="testDeterministicRouting()" classname="com.cache.strategy.ModuloDistributionTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
